@@ -2,8 +2,8 @@ import xmltodict
 import json
 from pathlib import Path
 
-ruta_json = Path(__file__).parent / "datos.json"
-ruta_xml = Path(__file__).parent / "datos.xml"
+ruta_json = Path(__file__).parent / "datos" / "datos.json"
+ruta_xml = Path(__file__).parent / "datos" / "datos.xml"
 
 with open(ruta_json, "r", encoding="utf-8") as f:
     datos = json.load(f)
